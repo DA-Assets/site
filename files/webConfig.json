@@ -3423,6 +3423,34 @@
                      }
                   ]
                }
+            },
+            {
+               "version": "8",
+               "versionType": 0,
+               "releaseDate": "Aug 23, 2026",
+               "changelog": {
+                  "fixed": [
+                     {
+                        "description": "Fixed an issue where some images were missing from the exported ZIP archive."
+                     }
+                  ]
+               }
+            },
+            {
+               "version": "9",
+               "versionType": 0,
+               "releaseDate": "Sep 28, 2026",
+               "description": "ADDED:\n• Support for exporting `sharedPluginData` to `nodes/<id>.json`.\n• \"Shared plugin data namespace\" setting in plugin settings.",
+               "changelog": {
+                  "added": [
+                     {
+                        "description": "Support for exporting `sharedPluginData` to `nodes/<id>.json`."
+                     },
+                     {
+                        "description": "\"Shared plugin data namespace\" setting in plugin settings."
+                     }
+                  ]
+               }
             }
          ]
       },
