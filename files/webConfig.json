@@ -2631,11 +2631,16 @@
               }
             ]
           }
+        },
+        {
+          "version": "8.0.0",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     },
     {
-      "name": "D.A. Button",
+      "name": "AniButton",
       "assetType": 2,
       "oldVersionDaysCount": 28,
       "versions": [
@@ -2709,6 +2714,11 @@
               }
             ]
           }
+        },
+        {
+          "version": "3.0.3",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     },
@@ -3116,11 +3126,16 @@
               }
             ]
           }
+        },
+        {
+          "version": "2.1.0",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     },
     {
-      "name": "D.A. Localizator",
+      "name": "AnyLocalizer",
       "assetType": 4,
       "oldVersionDaysCount": 28,
       "versions": [
@@ -3230,6 +3245,11 @@
               }
             ]
           }
+        },
+        {
+          "version": "4.0.0",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     },
@@ -3268,6 +3288,11 @@
               }
             ]
           }
+        },
+        {
+          "version": "1.2.2",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     },
@@ -3406,11 +3431,28 @@
               }
             ]
           }
+        },
+        {
+          "version": "3.1.0",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     },
     {
-      "name": "ZIP Project Exporter",
+      "name": "Figmage",
+      "assetType": 7,
+      "oldVersionDaysCount": 28,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "name": "Figma Exporter for Unity",
       "assetType": 8,
       "oldVersionDaysCount": 28,
       "versions": [
@@ -3542,87 +3584,26 @@
       ]
     },
     {
-      "name": "DA-MCP-Server",
-      "assetType": 9,
+      "name": "MasterGo Converter for Unity",
+      "assetType": 10,
       "oldVersionDaysCount": 28,
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "7.4.2",
           "versionType": 0,
-          "releaseDate": "May 24, 2026",
-          "description": "ADDED:\n• McpServerBootstrapper prepares the local uv/Python environment in Library/DA-MCP, starts the Python server through uv with a PID file, and supports graceful shutdown.\n• TerminalLauncher starts the local HTTP server in a visible terminal window: Windows cmd start, macOS Terminal .command, or a Linux terminal emulator.\n• McpServerDesiredState stores the desired server state through EditorPrefs for auto-restore.\n• McpTransportAutoRestore auto-restores the server and HTTP connection after a Unity domain reload.\n• McpUi provides shared UITK Server and Clients sections for the control window and McpServerConfig inspector.\n• McpControlWindow is a new EditorWindow with Connect, Clients, Instances, Tools, Resources, and Recent Calls tabs; the Connect tab renders the Server and Clients sections.\n• McpAssetTab adds an inspector for McpServerConfig assets, using the same Server and Clients sections as McpControlWindow.\n• McpLocalization adds localization through McpLocKey and a CSV file.\n• McpConfig adds a global settings ScriptableObject, including Show Server Console Window.\n• McpRegistrySO adds a server configuration registry.\n• SubServerManager dynamically creates per-asset FastMCP sub-servers in the Starlette gateway at /{endpoint_path}/mcp.\n• Edit mode tests were added for McpClientConfigurator.\n\nCHANGED:\n• DaMcp* naming was consolidated under Mcp* names: BridgeAutoConnector, ClientConfigurator, ClientRegistry, CodexConfigurator, InstanceRegistry, JsonConfigurator, RecentCalls, ServerHealth, and ServerProcess.\n• McpServerProcess now supports PID files, auto-detection through netstat/wmic, health checks through HttpClient, a 6-hour session timeout, idempotent start, and terminal/hidden launch modes.\n• McpClientConfigurator now supports additional IDE clients.\n• McpCodexConfigurator now supports Codex configuration.\n• When the console window is enabled, uv sync --locked --no-dev runs inside the terminal window before uv run, so a fresh install is visible to the user. In hidden mode, sync remains hidden.\n• The Python server keeps the Starlette gateway for /health, /api/*, and /hub/bridge, while startup banner and startup log now use the FastMCP rich logger; dynamic per-asset MCP endpoints are mounted through FastMCP sub-servers in SubServerManager.\n• Server UI statuses now use text rows: Local Server: Running and Unity Bridge: Connected; manual Connect Unity and Disconnect Unity buttons were removed, and the bridge connects automatically after start or restore.\n• The Configure All Detected Clients button was moved below the Configure and Copy Config buttons.\n• UnityBridgeHub.configure() now accepts sub_manager instead of dynamic_tools and dynamic_resources.\n• Unity bridge naming now uses unity_bridge_hub.py, unity_session_registry.py, UnityBridgeHub, UnitySessionRegistry, and UnityToolBindingService.",
-          "changelog": {
-            "added": [
-              {
-                "description": "McpServerBootstrapper prepares the local uv/Python environment in Library/DA-MCP, starts the Python server through uv with a PID file, and supports graceful shutdown."
-              },
-              {
-                "description": "TerminalLauncher starts the local HTTP server in a visible terminal window: Windows cmd start, macOS Terminal .command, or a Linux terminal emulator."
-              },
-              {
-                "description": "McpServerDesiredState stores the desired server state through EditorPrefs for auto-restore."
-              },
-              {
-                "description": "McpTransportAutoRestore auto-restores the server and HTTP connection after a Unity domain reload."
-              },
-              {
-                "description": "McpUi provides shared UITK Server and Clients sections for the control window and McpServerConfig inspector."
-              },
-              {
-                "description": "McpControlWindow is a new EditorWindow with Connect, Clients, Instances, Tools, Resources, and Recent Calls tabs; the Connect tab renders the Server and Clients sections."
-              },
-              {
-                "description": "McpAssetTab adds an inspector for McpServerConfig assets, using the same Server and Clients sections as McpControlWindow."
-              },
-              {
-                "description": "McpLocalization adds localization through McpLocKey and a CSV file."
-              },
-              {
-                "description": "McpConfig adds a global settings ScriptableObject, including Show Server Console Window."
-              },
-              {
-                "description": "McpRegistrySO adds a server configuration registry."
-              },
-              {
-                "description": "SubServerManager dynamically creates per-asset FastMCP sub-servers in the Starlette gateway at /{endpoint_path}/mcp."
-              },
-              {
-                "description": "Edit mode tests were added for McpClientConfigurator."
-              }
-            ],
-            "changed": [
-              {
-                "description": "DaMcp* naming was consolidated under Mcp* names: BridgeAutoConnector, ClientConfigurator, ClientRegistry, CodexConfigurator, InstanceRegistry, JsonConfigurator, RecentCalls, ServerHealth, and ServerProcess."
-              },
-              {
-                "description": "McpServerProcess now supports PID files, auto-detection through netstat/wmic, health checks through HttpClient, a 6-hour session timeout, idempotent start, and terminal/hidden launch modes."
-              },
-              {
-                "description": "McpClientConfigurator now supports additional IDE clients."
-              },
-              {
-                "description": "McpCodexConfigurator now supports Codex configuration."
-              },
-              {
-                "description": "When the console window is enabled, uv sync --locked --no-dev runs inside the terminal window before uv run, so a fresh install is visible to the user. In hidden mode, sync remains hidden."
-              },
-              {
-                "description": "The Python server keeps the Starlette gateway for /health, /api/*, and /hub/bridge, while startup banner and startup log now use the FastMCP rich logger; dynamic per-asset MCP endpoints are mounted through FastMCP sub-servers in SubServerManager."
-              },
-              {
-                "description": "Server UI statuses now use text rows: Local Server: Running and Unity Bridge: Connected; manual Connect Unity and Disconnect Unity buttons were removed, and the bridge connects automatically after start or restore."
-              },
-              {
-                "description": "The Configure All Detected Clients button was moved below the Configure and Copy Config buttons."
-              },
-              {
-                "description": "UnityBridgeHub.configure() now accepts sub_manager instead of dynamic_tools and dynamic_resources."
-              },
-              {
-                "description": "Unity bridge naming now uses unity_bridge_hub.py, unity_session_registry.py, UnityBridgeHub, UnitySessionRegistry, and UnityToolBindingService."
-              }
-            ]
-          }
+          "releaseDate": "Dec 13, 2026"
+        }
+      ]
+    },
+    {
+      "name": "Penpot Converter for Unity",
+      "assetType": 11,
+      "oldVersionDaysCount": 28,
+      "versions": [
+        {
+          "version": "7.5.5",
+          "versionType": 0,
+          "releaseDate": "Dec 13, 2026"
         }
       ]
     }
