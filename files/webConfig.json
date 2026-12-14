@@ -2635,7 +2635,161 @@
         {
           "version": "8.0.0",
           "versionType": 0,
-          "releaseDate": "Dec 13, 2026"
+          "releaseDate": "Dec 13, 2026",
+          "description": "Full Unity CLI support for an end-to-end unattended import pipeline, conversion accuracy fixes, improved sprite deduplication, simplified Google Fonts downloading (no API key required + China mirror support), Unity 7 support, and much more - see details below.\n\nWARNING: This update is not compatible with previous versions of converter, so please delete all files from previous converter versions before importing this one.\n\nADDED:\n• Native Unity CLI automation commands. Added SKILL.md.\n• Support for UniText 3.\n• 'SVGImporterSettings' for customizing imported SVG asset settings.\n• Fallback SVG path synthesis for vector shapes without 'FillGeometry'.\n• Keyless Google Fonts downloading with 'ChinaMirror' ('fonts.gstatic.cn') support, and standalone 'download_fonts' export.\n• 'RectMask2D' and alpha-clip support for 'ImageLinear', using 'RectMask2D' automatically on non-rotated Linear frames.\n• Structural Similarity Index comparison for sprite duplicate detection to reduce false positives and false negatives from minor pixel differences.\n• Global '[G]' preference badges with tooltips for converter settings stored globally across all converter instances and Unity projects rather than on individual converter components.\n• Recent Projects history for .zip archives in 'ImportMode.Zip', with localized errors and auto-removal for missing files.\n• Automatic switching of conflicting import settings ('UIFramework', 'ImageComponent', 'TextComponent', 'ImageFormat', and 'LocalizationComponent') to compatible combinations.\n\nCHANGED:\n• Required 'com.unity.nuget.newtonsoft-json' '3.0.2'+ as a UPM dependency. This is now the only supported way to install Newtonsoft.JSON (Json.NET). If your project includes Newtonsoft.JSON as a DLL or via another installation method, the converter will not recognize it and will throw an error.\n• Packaged the core as the standalone UPM package 'com.da-assets.ui-converter.core', standardized namespaces ('DA_Assets.UIConverter.Core'), assemblies, and naming conventions, decoupled product-specific logic, and extracted third-party/optional UI drawers into 'com.da-assets.ui-converter.modules'.\n• Removed 'FcuConfig' - shared converter settings are now stored in 'Preferences'.\n\nREMOVED:\n• Legacy MCP tooling.\n• Support for D.A. Localization and D.A. Button (temporarily).\n\nFIXED:\n• Cross-axis and 'totalMax' collapse in AutoLayout sizing.\n• 'HUG' and 'LINE' preferred sizing in AutoLayout.\n• 'MIN' and 'BASELINE' alignments in AutoLayout.\n• Unity 6.7 spacer size delta handling in AutoLayout.\n• Nested container wiping in AutoLayout.\n• Root canvas frame expansion issues.\n• Scale-constraint anchor fallbacks.\n• Top-pivot scoping in layout calculations.\n• Rotated 'GROUP' ancestor angles on Canvas.\n• Skipping 'GROUP' and 'BOOLEAN_OPERATION' ancestors in world and DOM local transforms.\n• Rotated AutoLayout pivots.\n• Mirrored matrix transforms.\n• Rotated 'Mask' graphics.\n• Zero-opacity layout preservation.\n• Downloadable rotation hashing.\n• Invisible child render bounds.\n• Post-conversion degree rounding.\n• Filtered invisible fills during tag evaluation so icon containers no longer receive empty image components.\n• Preserved 9-slice padding during raster trimming.\n• '.meta' GUID corruption.\n• 'SpriteSlicer' null reference errors.\n• Serialized sprite writes under 'DisallowAutoRefresh'.\n• Prefab instance protection during re-imports.\n• Bottom-up prefab creation.\n• CLI step-0 duplicate resolution.\n• Preserved remote API error payloads and classified HTTP '401'/'403'/'404' download errors.\n• Empty document and page guards in project font downloads.\n• Worker-thread localization template caching during progress logging.\n• Editor UI validation, dynamic field updates, and preference indentation across converter settings tabs.\n• CSV comma escaping.\n• 'AnyLocalizer', 'AniButton', 'UniText', and 'Nova' localization binding.",
+          "changelog": {
+            "added": [
+              {
+                "description": "Native Unity CLI automation commands. Added SKILL.md."
+              },
+              {
+                "description": "Support for UniText 3."
+              },
+              {
+                "description": "'SVGImporterSettings' for customizing imported SVG asset settings."
+              },
+              {
+                "description": "Fallback SVG path synthesis for vector shapes without 'FillGeometry'."
+              },
+              {
+                "description": "Keyless Google Fonts downloading with 'ChinaMirror' ('fonts.gstatic.cn') support, and standalone 'download_fonts' export."
+              },
+              {
+                "description": "'RectMask2D' and alpha-clip support for 'ImageLinear', using 'RectMask2D' automatically on non-rotated Linear frames."
+              },
+              {
+                "description": "Structural Similarity Index comparison for sprite duplicate detection to reduce false positives and false negatives from minor pixel differences."
+              },
+              {
+                "description": "Global '[G]' preference badges with tooltips for converter settings stored globally across all converter instances and Unity projects rather than on individual converter components."
+              },
+              {
+                "description": "Recent Projects history for .zip archives in 'ImportMode.Zip', with localized errors and auto-removal for missing files."
+              },
+              {
+                "description": "Automatic switching of conflicting import settings ('UIFramework', 'ImageComponent', 'TextComponent', 'ImageFormat', and 'LocalizationComponent') to compatible combinations."
+              }
+            ],
+            "changed": [
+              {
+                "description": "Required 'com.unity.nuget.newtonsoft-json' '3.0.2'+ as a UPM dependency. This is now the only supported way to install Newtonsoft.JSON (Json.NET). If your project includes Newtonsoft.JSON as a DLL or via another installation method, the converter will not recognize it and will throw an error."
+              },
+              {
+                "description": "Packaged the core as the standalone UPM package 'com.da-assets.ui-converter.core', standardized namespaces ('DA_Assets.UIConverter.Core'), assemblies, and naming conventions, decoupled product-specific logic, and extracted third-party/optional UI drawers into 'com.da-assets.ui-converter.modules'."
+              },
+              {
+                "description": "Removed 'FcuConfig' - shared converter settings are now stored in 'Preferences'."
+              }
+            ],
+            "removed": [
+              {
+                "description": "Legacy MCP tooling."
+              },
+              {
+                "description": "Support for D.A. Localization and D.A. Button (temporarily)."
+              }
+            ],
+            "fixed": [
+              {
+                "description": "Cross-axis and 'totalMax' collapse in AutoLayout sizing."
+              },
+              {
+                "description": "'HUG' and 'LINE' preferred sizing in AutoLayout."
+              },
+              {
+                "description": "'MIN' and 'BASELINE' alignments in AutoLayout."
+              },
+              {
+                "description": "Unity 6.7 spacer size delta handling in AutoLayout."
+              },
+              {
+                "description": "Nested container wiping in AutoLayout."
+              },
+              {
+                "description": "Root canvas frame expansion issues."
+              },
+              {
+                "description": "Scale-constraint anchor fallbacks."
+              },
+              {
+                "description": "Top-pivot scoping in layout calculations."
+              },
+              {
+                "description": "Rotated 'GROUP' ancestor angles on Canvas."
+              },
+              {
+                "description": "Skipping 'GROUP' and 'BOOLEAN_OPERATION' ancestors in world and DOM local transforms."
+              },
+              {
+                "description": "Rotated AutoLayout pivots."
+              },
+              {
+                "description": "Mirrored matrix transforms."
+              },
+              {
+                "description": "Rotated 'Mask' graphics."
+              },
+              {
+                "description": "Zero-opacity layout preservation."
+              },
+              {
+                "description": "Downloadable rotation hashing."
+              },
+              {
+                "description": "Invisible child render bounds."
+              },
+              {
+                "description": "Post-conversion degree rounding."
+              },
+              {
+                "description": "Filtered invisible fills during tag evaluation so icon containers no longer receive empty image components."
+              },
+              {
+                "description": "Preserved 9-slice padding during raster trimming."
+              },
+              {
+                "description": "'.meta' GUID corruption."
+              },
+              {
+                "description": "'SpriteSlicer' null reference errors."
+              },
+              {
+                "description": "Serialized sprite writes under 'DisallowAutoRefresh'."
+              },
+              {
+                "description": "Prefab instance protection during re-imports."
+              },
+              {
+                "description": "Bottom-up prefab creation."
+              },
+              {
+                "description": "CLI step-0 duplicate resolution."
+              },
+              {
+                "description": "Preserved remote API error payloads and classified HTTP '401'/'403'/'404' download errors."
+              },
+              {
+                "description": "Empty document and page guards in project font downloads."
+              },
+              {
+                "description": "Worker-thread localization template caching during progress logging."
+              },
+              {
+                "description": "Editor UI validation, dynamic field updates, and preference indentation across converter settings tabs."
+              },
+              {
+                "description": "CSV comma escaping."
+              },
+              {
+                "description": "'AnyLocalizer', 'AniButton', 'UniText', and 'Nova' localization binding."
+              }
+            ],
+            "notes": [
+              {
+                "description": "Full Unity CLI support for an end-to-end unattended import pipeline, conversion accuracy fixes, improved sprite deduplication, simplified Google Fonts downloading (no API key required + China mirror support), Unity 7 support, and much more - see details below.\n\nWARNING: This update is not compatible with previous versions of converter, so please delete all files from previous converter versions before importing this one."
+              }
+            ]
+          }
         }
       ]
     },
